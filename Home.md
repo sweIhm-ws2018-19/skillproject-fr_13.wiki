@@ -1,0 +1,6 @@
+# Welcome to the skillproject-fr_13 wiki!
+
+This wiki is designed by members of Team Fr_13.
+
+## The first Assignment:
+[Assignment 1](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Assignment-1:-UML)
