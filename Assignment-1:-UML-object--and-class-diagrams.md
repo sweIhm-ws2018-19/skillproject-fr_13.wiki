@@ -1,4 +1,4 @@
-This page contains the links to the solutions to the UML Object- and Class Diagrams assignment posed in the second lab, as requested in the assignment specifications.
+This page contains the links to the solutions to the UML object and class diagrams assignment posed in the second lab, as requested in the assignment specifications.
 
 ## Excercise 4
 - [Raw Java source file]( https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr_13/master/UML/1_%C3%9Cbungsblatt_4_Aufgabe.java )
