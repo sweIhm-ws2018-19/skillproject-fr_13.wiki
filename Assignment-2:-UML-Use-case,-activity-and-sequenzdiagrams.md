@@ -1,7 +1,7 @@
 This page contains the links to the solutions to the UML Use case, activity and sequenzdiagram assignment posed in the third lab, as requested in the assignment specifications.
 
 ## Excercise 1
-
+[Solution](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/dev/UML/2_%C3%9Cbungsblatt_1_Aufgabe.png)
 ## Excercise 3
 
 ## Excercise 4
