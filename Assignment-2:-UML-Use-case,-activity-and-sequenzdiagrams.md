@@ -3,7 +3,7 @@ This page contains the links to the solutions to the UML Use case, activity and 
 ## Excercise 1
 [Solution](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/dev/UML/2_%C3%9Cbungsblatt_1_Aufgabe.png)
 ## Excercise 3
-
+[Solution](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/dev/UML/2_%C3%9Cbungsblatt_3_Aufgabe.png)
 ## Excercise 4
 
 ## Excercise 6
