@@ -1,2 +1,0 @@
-# Systemidee
-## Score Keeper
