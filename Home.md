@@ -9,4 +9,4 @@ This wiki is designed by members of Team Fr_13.
 [Assignment 2: UML Use case, activity and sequenzdiagrams](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Assignment-2:-UML-Use-case,-activity-and-sequenzdiagrams)
 
 ## Sprint 0 - Anforderungsanalyse und Product Backlog
-[Systemidee: Score Keeper](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Sprint-0#score-keeper)
+[Score Keeper](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Sprint-0#score-keeper)
