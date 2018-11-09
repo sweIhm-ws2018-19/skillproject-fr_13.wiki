@@ -3,3 +3,7 @@
 Bei Gesellschaftsspielen ist das mitnotieren bestimmter Spielestatistiken oftmals aufwendig und spielflussunterbrechend. Der  Alexa Skill soll Personen bei Gesellschaftsspielen unterstützen. Angestrebt wird als Basisfunktion die Unterstützung eines einzigen Spiels das dann von Mitspielern über eine einzige Alexa Mensch-Maschine Schnittstelle genutzt werden kann.
 Die Entwicklung des Skills soll im Rahmen des Praktikums zu Softwareengineering stattfinden und als Ziel soll ein Einsatzbereiter Prototyp geschaffen werden, dieser soll wenigstens einige Basisfeatures haben. Angestrebt wird als Basisfunktion die Unterstützung eines einzigen Spiels (z.B. Kniffel, Schafkopf, Watten, Skat oder andere)  das mithilfe des Skills vereinfacht werden soll. 
 Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spielerdaten permanent im System zu halten statistische Auswertungen vorzunehmen und auf Anfrage Auskunft über diese zu geben oder Hilfestellungen zu liefern. Neue Spiele sollen leicht in den Skill integrierbar sein. 
+
+## Anwendungsfalldiagramm
+
+## Anwendungsfallbeschreibung
