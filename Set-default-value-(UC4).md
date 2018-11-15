@@ -17,7 +17,7 @@
 			<p>Der Alexa-Skill setzt nach der Einrichtung eines Spiel-Profils
 			einen Startwert abhängig von dem Spiel, das gespielt werden
 			soll (verschiedene Startwerte: Darts, Schafkopf, etc.) und
-			bestätigt diesen Vorrang. 
+			bestätigt diesen Vorgang. 
 			</p>
 		</td>
 	</tr>
