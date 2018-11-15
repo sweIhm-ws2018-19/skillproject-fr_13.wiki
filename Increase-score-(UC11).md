@@ -6,7 +6,7 @@
 			<p><b>Name</b></p>
 		</td>
 		<td style="border: 1px solid #000000; padding-top: 0cm; padding-bottom: 0cm; padding-left: 0.2cm; padding-right: 0.19cm" width="287">
-			<p><b>Increase score</b><b> (UC)</b></p>
+			<p><b>Increase score</b><b> (UC11)</b></p>
 		</td>
 	</tr>
 	<tr valign="top">
