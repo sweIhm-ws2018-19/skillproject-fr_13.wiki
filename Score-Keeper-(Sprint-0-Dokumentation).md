@@ -7,3 +7,4 @@ Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spiel
 ## Anwendungsfalldiagramm
 ![Score Keeper Use Case Diagram](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/dev/ScoreKeeper/Design/ScoreKeeperUseCases.png)
 ## Anwendungsfallbeschreibung
+[Start Game Session](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Start-Game-Session-(UC1))
