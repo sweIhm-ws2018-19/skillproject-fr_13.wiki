@@ -1,6 +1,16 @@
 # ScoreKeeper
 ## [Die Idee hinter ScoreKeeper](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Score-Keeper-(Sprint-0-Dokumentation)#die-idee-hinter-score-keeper)
 ## Anwendungsfallbeschreibungen
-[Start Game Session](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Start-Game-Session-(UC1))
+[Start Game Session (UC1)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Start-Game-Session-(UC1))
 
-[Set Game Profile](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Set-Game-Profile-(UC2))
+[Set Game Profile (UC2)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Set-Game-Profile-(UC2))
+
+[Add new Player (UC3)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Add-new-Player-(UC3))
+
+[Set default value (UC4)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Set-default-value-(UC4))
+
+[Set value change function (UC5)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Set-value-change-function-(UC5))
+
+[Get Highscore (UC6)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Get-Highscore-(UC6))
+
+[Change score (UC7)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Change-score-(UC7))
