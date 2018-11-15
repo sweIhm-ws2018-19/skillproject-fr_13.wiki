@@ -5,5 +5,5 @@ Die Entwicklung des Skills soll im Rahmen des Praktikums zu Softwareengineering 
 Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spielerdaten permanent im System zu halten statistische Auswertungen vorzunehmen und auf Anfrage Auskunft über diese zu geben oder Hilfestellungen zu liefern. Neue Spiele sollen leicht in den Skill integrierbar sein. 
 
 ## Anwendungsfalldiagramm
-
+![Score Keeper Use Case Diagram](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/dev/ScoreKeeper/Design/ScoreKeeperUseCases.png)
 ## Anwendungsfallbeschreibung
