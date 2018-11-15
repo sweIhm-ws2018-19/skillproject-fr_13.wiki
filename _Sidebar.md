@@ -14,3 +14,7 @@
 [Get Highscore (UC6)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Get-Highscore-(UC6))
 
 [Change score (UC7)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Change-score-(UC7))
+
+[Increase score (UC11)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Increase-score-(UC11))
+
+[Decrease score (UC12)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Decrease-score-(UC12))
