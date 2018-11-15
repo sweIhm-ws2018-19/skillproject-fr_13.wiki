@@ -32,3 +32,6 @@ Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spiel
 [Increase score (UC11)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Increase-score-(UC11))
 
 [Decrease score (UC12)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Decrease-score-(UC12))
+
+## Fachklassenmodell
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/raw/08d5925d33ee8e16c4a8ca1705004732351ffb8e/ScoreKeeper/Design/Fachklassenmodell.png)
