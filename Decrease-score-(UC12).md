@@ -6,7 +6,7 @@
 			<p class="western"><b>Name</b></p>
 		</td>
 		<td style="border: 1px solialiceblue; padding: 0cm" width="288">
-			<p class="western"><b>Increase score (UC</b><b>12</b><b>)</b></p>
+			<p class="western"><b>De1crease score (UC</b><b>12</b><b>)</b></p>
 		</td>
 	</tr>
 	<tr valign="top">
