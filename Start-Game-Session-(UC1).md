@@ -4,44 +4,43 @@
 <th>Start Game Session (UC1)</th>
 </tr>
 <tr>
-<th>Kurzbeschreibung</th>
-<th>Der Alexa-Skill kann eine neue Spielrunde starten und den Vorgang bestätigen.</th>
+<td>Kurzbeschreibung</td>
+<td>Der Alexa-Skill kann eine neue Spielrunde starten und den Vorgang bestätigen.</td>
 </tr>
 <tr>
-<th>Akteure</th>
-<th>Game Admin</th>
+<td>Akteure</td>
+<td>Game Admin</td>
 </tr>
 <tr>
-<th>Auslöser</th>
-<th>Der Game Admin sagt dem Skill ScoreKeeper, dass eine neue Spielrunde startet. Der Akteuer sagt z.B. „starte eine neue Spielrunde“</th>
+<td>Auslöser</td>
+<td>Der Game Admin sagt dem Skill ScoreKeeper, dass eine neue Spielrunde startet. Der Akteuer sagt z.B. „starte eine neue Spielrunde“</td>
 </tr>
 <tr>
-<th>Vorbedingungen</th>
-<th>keine</th>
+<td>Vorbedingungen</td>
+<td>keine</td>
 </tr>
 <tr>
-<th>Eingehende Informationen</th>
-<th>Befehl, eine neue Runde zu starten
-</th>
+<td>Eingehende Informationen</td>
+<td>Befehl, eine neue Runde zu starten</td>
 </tr>
 <tr>
-<th>Ergebnisse</th>
-<th>(Eine neue Spielrunde wird gestartet. Der Skill wiederholt zur Bestätigung, dass eine neue Spielrunde gestartet wird.)</th>
+<td>Ergebnisse</td>
+<td>(Eine neue Spielrunde wird gestartet. Der Skill wiederholt zur Bestätigung, dass eine neue Spielrunde gestartet wird.)</td>
 </tr>
 <tr>
-<th>Nachbedingungen</th>
-<th>Spielprofil muss angelegt werden, Spieler müssen zum Spiel hinzugefügt werden, Spielstände müssen eingehen</th>
+<td>Nachbedingungen</td>
+<td>Spielprofil muss angelegt werden, Spieler müssen zum Spiel hinzugefügt werden, Spielstände müssen eingehen</td>
 </tr>
 <tr>
-<th>Ablauf</th>
-<th>1. Äußerung analysieren <br/>2. Starteingabe in Äußerung finden <br/>3. Spielrunde starten <br/>4. Runden-Start zur Kontrolle ausgeben</th>
+<td>Ablauf</td>
+<td>1. Äußerung analysieren <br/>2. Starteingabe in Äußerung finden <br/>3. Spielrunde starten <br/>4. Runden-Start zur Kontrolle ausgeben</td>
 </tr>
 <tr>
-<th>Erweiterungen</th>
-<th></th>
+<td>Erweiterungen</td>
+<td></td>
 </tr>
 <tr>
-<th>Alternativen</th>
-<th></th>
+<td>Alternativen</td>
+<td></td>
 </tr>
 </table>
