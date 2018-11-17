@@ -3,9 +3,13 @@
 Der Score Keeper Skill soll fehlerfrei start- und beendbar sein und die Grundfunktionalität eines Punkteassistenten bereitstellen, den Punktestand eines bei Namen genannten Spielteilnehmers zu speichern und auf Aufforderung die Punktestände aller Spielteilnehmer auszugeben.
 
 # Zusammenfassung wesentlicher User Stories
-## [Skill Start](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/27) / [Spiel starten](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/29)
+## [Skill Start](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/27)
 
-In der ersten Version sollen diese beiden User Stories vereint sein. Nach Skillstart ist der Skill sofort in dem Zustand, dass Punktestände für Spielteilnehmer gesetzt werden können.
+Der Skill kann geöffnet werden und eine Begrüßung erklingt.
+
+## [Ein Spiel starten](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/29)
+
+Der Skill kann in den Zustand versetzt werden, dass Punktestände von Spielern gespeichert und wiedergegeben werden können.
 
 ## [Punktestand setzen](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/34)
 
