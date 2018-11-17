@@ -21,4 +21,4 @@ Alexa gibt auf Aufforderung alle gespeicherten Punktestände mit den zugehörige
 
 ## [Skill Ende](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/39)
 
-Der Skill kann sicher beendet werden. Vorerst findet keine persistente Speicherung der Punktedaten statt.
+Der Skill kann sicher beendet werden. Vorerst findet keinerlei persistente Speicherung statt.
