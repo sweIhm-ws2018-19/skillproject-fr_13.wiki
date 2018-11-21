@@ -19,6 +19,10 @@ Der Nutzer kann den Namen eines Spielteilnehmers und einen zugehörigen Punktest
 
 Alexa gibt auf Aufforderung alle gespeicherten Punktestände mit den zugehörigen Spielteilnehmernamen aus.
 
+## [Ein Spiel beenden](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/33)
+
+Eine Spielsitzung kann beendet werden, so dass die gespeicherten Punktestände zurückgesetzt werden.
+
 ## [Skill Ende](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/39)
 
 Der Skill kann sicher beendet werden.
