@@ -1,6 +1,6 @@
 # Sprintziel
 
-Der Score Keeper Skill soll fehlerfrei start- und beendbar sein und die Grundfunktionalität eines Punkteassistenten bereitstellen, den Punktestand eines bei Namen genannten Spielteilnehmers zu speichern und auf Aufforderung die Punktestände aller Spielteilnehmer auszugeben.
+Der Score Keeper Skill soll fehlerfrei start- und beendbar sein und die Grundfunktionalität eines Punkteassistenten bereitstellen, den Punktestand bei Namen genannter Spielteilnehmer zu speichern und auf Aufforderung die Punktestände aller Spielteilnehmer auszugeben.
 
 # Zusammenfassung wesentlicher User Stories
 ## [Skill Start](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/27)
