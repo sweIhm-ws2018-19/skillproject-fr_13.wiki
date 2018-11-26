@@ -30,9 +30,3 @@
 [Increase score (UC11)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Increase-score-(UC11))
 
 [Decrease score (UC12)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Decrease-score-(UC12))
-
-# UML-Aufgabenblätter
-
-[Aufgabenblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Assignment-1:-UML-object--and-class-diagrams)
-
-[Aufgabenblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Assignment-2:-UML-Use-case,-activity-and-sequenzdiagrams)
