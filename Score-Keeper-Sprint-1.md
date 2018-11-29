@@ -28,5 +28,3 @@ Eine Spielsitzung kann beendet werden, so dass die gespeicherten Punktestände z
 Der Skill kann sicher beendet werden.
 
 
-##Aktivitätsdiagramm
-![] (https://github.com/sweIhm-ws2018-19/skillproject-fr_13/blob/master/design/Sprint_1/Aktivit%C3%A4tsdiagramm_%C3%9Cbersicht.png)
