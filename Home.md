@@ -11,7 +11,7 @@ Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spiel
 ## [Statischer Prototyp mit getstoryline.com](https://app.invocable.com/shared/projects/2cb7131f08bfb6cf5ec201b56c716d962a7bbdd2)
 
 ## Anwendungsfalldiagramm
-![Score Keeper Use Case Diagram](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/raw/08d5925d33ee8e16c4a8ca1705004732351ffb8e/ScoreKeeper/Design/ScoreKeeperUseCases.png)
+![Score Keeper Use Case Diagram](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr_13/master/design/ScoreKeeperUseCases.png)
 ## Anwendungsfallbeschreibung
 [Start Game Session (UC1)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Start-Game-Session-(UC1))
 
@@ -38,4 +38,4 @@ Die Basisfunktionalität soll um die Möglichkeit erweitert werden können Spiel
 [Decrease score (UC12)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Decrease-score-(UC12))
 
 ## Fachklassenmodell
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/raw/08d5925d33ee8e16c4a8ca1705004732351ffb8e/ScoreKeeper/Design/Fachklassenmodell.png)
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr_13/master/design/Fachklassenmodell.png)
