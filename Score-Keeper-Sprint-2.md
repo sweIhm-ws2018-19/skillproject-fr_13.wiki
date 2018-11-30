@@ -1,0 +1,2 @@
+# Sprintziel
+Das anlegen eines Spielprofils, in welchem Startwerte, Punkte Veränderung und Sieg Bedingung enthalten sind, ist möglich. Es können neue Spieler aufgrund des gewählten Spielprofils angelegt werden. Funktionen zum addieren oder subtrahieren der Punkte sind vorhanden. Die Punkte eines bestimmten Spielers können ausgegeben werden.
