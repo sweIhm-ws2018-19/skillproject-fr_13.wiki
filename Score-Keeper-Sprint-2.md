@@ -10,7 +10,7 @@ Die Punkte eines Spielers können um einen bestimmten Wert vergrößert werden. 
 ## [Punkte subtrahieren](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/36)
 Die Punkte eines Spielers können um einen bestimmten Wert verringert werden. Die neuen Punktestände werden von Alexa per Sprachausgabe bestätigt.
 # UML Diagramme
-## Klassendiagramm des aktualisierten Skill
+## Klassendiagramm
 ![Klassendiagramm des 2. Sprints](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr_13/master/design/Sprint_2/Klassendiagramm_%C3%9Cbersicht.png)
-## Aktivitätendiagramm des aktualisierten Skill
+## Aktivitätendiagramm
 ![Aktivitätsdiagramm des 2. Sprints](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr_13/master/design/Sprint_2/Aktivit%C3%A4tsdiagramm_%C3%9Cbersicht.png)
