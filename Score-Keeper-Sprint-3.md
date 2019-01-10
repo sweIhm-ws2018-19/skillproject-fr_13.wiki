@@ -1,5 +1,5 @@
 # Sprintziel
-In diesem Sprint wurde der Skill für die praktisch Anwendung weiter ausgebaut. Das Problem der Hypersensitivität wurde bedacht und an bestehenden Programmstrukturen wurden Änderungen vollzogen, die sich aus der praktischen Erfahrung gezeigt haben.
+In diesem Sprint wurde der Skill für die praktisch Anwendung weiter ausgebaut. Das Problem der Hypersensitivität wurde bedacht und an bestehenden Programmstrukturen wurden Änderungen vollzogen, die sich aus der praktischen Erfahrung gezeigt haben. Zudem wurde der Grundstein für eine Spezialisierung auf einzelne Spiele bedacht, die in weiteren Sprints ausbaubar währe.
 # Zusammenfassung wesentlicher User-Stories
 ## [Score Keeper Hilfe](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/issues/31)
 Die Hilfe wurde im Rahmen des Sprints angepasst und bietet nur Auskunft über zahlreiche Befehle, die der Nutzer für das Spiel seiner Wahl verwenden kann.
