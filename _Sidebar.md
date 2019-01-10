@@ -11,7 +11,7 @@
 [Übersicht](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Score-Keeper-Sprint-2)
 
 ## Sprint 3
-[Übersicht](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Sprint-3)
+[Übersicht](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Score-Keeper-Sprint-3)
 
 ## Anwendungsfallbeschreibungen
 [Start Game Session (UC1)](https://github.com/sweIhm-ws2018-19/skillproject-fr_13/wiki/Start-Game-Session-(UC1))
